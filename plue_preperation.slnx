@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/buisness_model/">
+    <Project Path="buisness_model/BuisnessModel.csproj" />
+  </Folder>
+  <Project Path="BuisnessModelTests/BuisnessModelTests.csproj" />
+</Solution>
